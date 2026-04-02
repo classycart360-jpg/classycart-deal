@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClassyCart Deals</title>
+
+<style>
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background:#0f0f0f;
+  color:white;
+}
+
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background:#111;
+}
+
+.logo {
+  font-size:22px;
+  font-weight:bold;
+  color:#ff6600;
+}
+
+.search-box input {
+  padding:8px 15px;
+  border:none;
+  border-radius:20px;
+}
+
+.hero {
+  text-align:center;
+  padding:40px;
+}
+
+.categories {
+  text-align:center;
+}
+
+.categories button {
+  margin:5px;
+  padding:8px 15px;
+  border:none;
+  background:#333;
+  color:white;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.categories button:hover {
+  background:#ff6600;
+}
+
+.products {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap:20px;
+  padding:20px;
+}
+
+.card {
+  background:#1a1a1a;
+  padding:15px;
+  border-radius:15px;
+}
+
+.card img {
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.price {
+  color:#ff6600;
+}
+
+.buy {
+  display:inline-block;
+  margin-top:10px;
+  padding:8px 15px;
+  background:#ff6600;
+  color:white;
+  border-radius:8px;
+  text-decoration:none;
+}
+
+footer {
+  text-align:center;
+  padding:20px;
+  background:#111;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ClassyCart Deals</div>
+  <div class="search-box">
+    <input type="text" id="search" placeholder="Search..." onkeyup="filterProducts()">
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Best Deals Just For You</h1>
+</section>
+
+<div class="categories">
+  <button onclick="setCategory('all')">All</button>
+  <button onclick="setCategory('watch')">Watches</button>
+  <button onclick="setCategory('earbuds')">Earbuds</button>
+  <button onclick="setCategory('shoes')">Shoes</button>
+  <button onclick="setCategory('shirt')">Shirts</button>
+</div>
+
+<section class="products">
+
+<!-- WATCHES -->
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/81nj6IlZpVL._SY741_.jpg"><h3>premium watch</h3><p class="price">₹350</p><a href="https://amzn.to/3O26QXI" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/71syP5d3+SL._SY879_.jpg"><h3>best watch</h3><p class="price">₹299</p><a href="https://amzn.to/3NFBXZg" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/711NXCmUfbL._SX679_.jpg"><h3>best watch</h3><p class="price">₹299</p><a href="https://amzn.to/4sGdp1f" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/71nnxVb7itL._SX679_.jpg"><h3>best watch</h3><p class="price">₹299</p><a href="https://amzn.to/41GLaDK" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/61VyT+AYt-L._SX679_.jpg"><h3>best watch</h3><p class="price">₹399</p><a href="https://amzn.to/4dVEHfB" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/611AghCpjNL._SX679_.jpg"><h3>best watch</h3><p class="price">₹299</p><a href="https://amzn.to/4cg3Mk6" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/61osUiVgX1L._SX679_.jpg"><h3>best watch</h3><p class="price">₹299</p><a href="https://amzn.to/4c3OcqD" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/6141kcrJ5xL._SX679_.jpg"><h3>best watch</h3><p class="price">₹299</p><a href="https://amzn.to/41asagP" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/41JHlmXYDpL._SX679_.jpg"><h3>best watch</h3><p class="price">₹299</p><a href="https://amzn.to/47UPJOD" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/71vy-Z2vQhL._SY879_.jpg"><h3>best watch</h3><p class="price">₹499</p><a href="https://amzn.to/417fYxj" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/71WhncBXMhL._SX679_.jpg"><h3>best watch</h3><p class="price">₹399</p><a href="https://amzn.to/47xLnwx" class="buy">Buy</a></div>
+<div class="card" data-category="watch"><img src="https://m.media-amazon.com/images/I/51h7cSwAeNL._SX679_.jpg"><h3>best watch</h3><p class="price">₹399</p><a href="https://amzn.to/4tr0pwJ" class="buy">Buy</a></div>
+
+<!-- EARBUDS -->
+<div class="card" data-category="earbuds"><img src="https://m.media-amazon.com/images/I/71il16-75rL._SL1500_.jpg"><h3>best earbuds</h3><p class="price">₹499</p><a href="https://amzn.to/4tdeayS" class="buy">Buy</a></div>
+<div class="card" data-category="earbuds"><img src="https://m.media-amazon.com/images/I/61IEUVDyiyL._SL1500_.jpg"><h3>best earbuds</h3><p class="price">₹399</p><a href="https://amzn.to/4136LGr" class="buy">Buy</a></div>
+<div class="card" data-category="earbuds"><img src="https://m.media-amazon.com/images/I/61G3XGfYyWL._SL1500_.jpg"><h3>best earbuds</h3><p class="price">₹499</p><a href="https://amzn.to/4c7dFzA" class="buy">Buy</a></div>
+<div class="card" data-category="earbuds"><img src="https://m.media-amazon.com/images/I/31sKQDSh7VL.jpg"><h3>best earbuds</h3><p class="price">₹499</p><a href="https://amzn.to/3PHTvEM" class="buy">Buy</a></div>
+
+<!-- SHOES -->
+<div class="card" data-category="shoes"><img src="https://m.media-amazon.com/images/I/71pUiUDipiL._SY695_.jpg"><h3>chelsea shoes</h3><p class="price">₹499</p><a href="https://amzn.to/4s5sDf2" class="buy">Buy</a></div>
+
+<!-- SHIRTS -->
+<div class="card" data-category="shirt"><img src="https://m.media-amazon.com/images/I/71EKUMPRlxL._SY879_.jpg"><h3>casual tshirt</h3><p class="price">₹399</p><a href="https://amzn.to/3PzWizM" class="buy">Buy</a></div>
+<div class="card" data-category="shirt"><img src="https://m.media-amazon.com/images/I/51HwcW8SJAL.jpg"><h3>shirt for men</h3><p class="price">₹399</p><a href="https://amzn.to/3PIWr3V" class="buy">Buy</a></div>
+<div class="card" data-category="shirt"><img src="https://m.media-amazon.com/images/I/51Ju4kM4AVL._SX679_.jpg"><h3>men stylish shirt</h3><p class="price">₹399</p><a href="https://amzn.to/4tqKpuB" class="buy">Buy</a></div>
+
+<!-- OTHER -->
+<div class="card" data-category="other"><img src="https://m.media-amazon.com/images/I/519mdAYKTQL._SL1500_.jpg"><h3>luxury perfume</h3><p class="price">₹199</p><a href="https://amzn.to/4s3bRgD" class="buy">Buy</a></div>
+<div class="card" data-category="other"><img src="https://m.media-amazon.com/images/I/612a84U-aCL._SL1500_.jpg"><h3>cable converter</h3><p class="price">₹80</p><a href="https://amzn.to/4s39tqt" class="buy">Buy</a></div>
+
+</section>
+
+<footer>
+© 2026 ClassyCart Deals
+</footer>
+
+<script>
+let currentCategory = "all";
+
+function setCategory(cat){
+  currentCategory = cat;
+  filterProducts();
+}
+
+function filterProducts(){
+  let input = document.getElementById("search").value.toLowerCase();
+  let cards = document.querySelectorAll(".card");
+
+  cards.forEach(card => {
+    let title = card.querySelector("h3").innerText.toLowerCase();
+    let category = card.getAttribute("data-category");
+
+    let matchSearch = title.includes(input);
+    let matchCategory = (currentCategory === "all" || category === currentCategory);
+
+    if(matchSearch && matchCategory){
+      card.style.display = "block";
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
+</script>
+
+</body>
+</html>
